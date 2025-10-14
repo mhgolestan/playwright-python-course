@@ -1,0 +1,5 @@
+.venv
+.env
+playwright/test-results
+report.html
+assets/

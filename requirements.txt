@@ -1,0 +1,8 @@
+certifi==2025.10.5
+cffi==2.0.0
+cryptography==46.0.2
+meson==1.9.1
+numpy==2.3.3
+packaging==25.0
+pycparser==2.23
+wheel==0.45.1

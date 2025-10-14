@@ -1,0 +1,13 @@
+[project]
+name = "playwright-pytest-course"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "pytest>=8.4.2",
+    "pytest-bdd>=8.1.0",
+    "pytest-html>=4.1.1",
+    "pytest-playwright>=0.7.1",
+    "pytest-xdist>=3.8.0",
+]
